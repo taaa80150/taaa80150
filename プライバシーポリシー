@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="utf-8"><title>プライバシーポリシー - Auto-uploader</title></head>
+<body>
+<h1>プライバシーポリシー</h1>
+<p>Auto-uploader は、作者本人が自分のYouTubeチャンネルに、自分の動画をアップロードするための個人用ツールです。</p>
+<h2>取得する情報と使い方</h2>
+<ul>
+<li>YouTubeへの動画アップロード権限(youtube.upload)のみを使用します。</li>
+<li>この権限は、作者自身の動画をアップロードする目的にのみ使用します。</li>
+<li>認証情報(トークン)は、作者のパソコン内にのみ保存します。</li>
+</ul>
+<h2>第三者への提供</h2>
+<p>Googleのユーザーデータを、第三者に提供、販売、共有することはありません。開発者のサーバーへ送信することもありません。</p>
+<h2>連絡先</h2>
+<p>fuuutaaa80150@gmail.com</p>
+</body>
+</html>
